@@ -1,0 +1,601 @@
+ticker,company,forecast_date,predicted_price,lower_bound,upper_bound,method,confidence
+AMPR,Ampere Auto,2026-12-10,22.82,21.32,24.43,"trend+mean-reversion (60d MA), 95% vol band",LOW
+AMPR,Ampere Auto,2026-12-11,22.86,20.76,25.16,"trend+mean-reversion (60d MA), 95% vol band",LOW
+AMPR,Ampere Auto,2026-12-12,22.89,20.35,25.75,"trend+mean-reversion (60d MA), 95% vol band",LOW
+AMPR,Ampere Auto,2026-12-13,22.93,20.01,26.26,"trend+mean-reversion (60d MA), 95% vol band",LOW
+AMPR,Ampere Auto,2026-12-14,22.96,19.72,26.73,"trend+mean-reversion (60d MA), 95% vol band",LOW
+AMPR,Ampere Auto,2026-12-15,22.99,19.47,27.16,"trend+mean-reversion (60d MA), 95% vol band",LOW
+AMPR,Ampere Auto,2026-12-16,23.03,19.24,27.56,"trend+mean-reversion (60d MA), 95% vol band",LOW
+AMPR,Ampere Auto,2026-12-17,23.06,19.03,27.95,"trend+mean-reversion (60d MA), 95% vol band",LOW
+AMPR,Ampere Auto,2026-12-18,23.1,18.84,28.32,"trend+mean-reversion (60d MA), 95% vol band",LOW
+AMPR,Ampere Auto,2026-12-19,23.13,18.66,28.68,"trend+mean-reversion (60d MA), 95% vol band",LOW
+AMPR,Ampere Auto,2026-12-20,23.17,18.49,29.02,"trend+mean-reversion (60d MA), 95% vol band",LOW
+AMPR,Ampere Auto,2026-12-21,23.2,18.33,29.36,"trend+mean-reversion (60d MA), 95% vol band",LOW
+AMPR,Ampere Auto,2026-12-22,23.24,18.19,29.69,"trend+mean-reversion (60d MA), 95% vol band",LOW
+AMPR,Ampere Auto,2026-12-23,23.27,18.05,30.01,"trend+mean-reversion (60d MA), 95% vol band",LOW
+AMPR,Ampere Auto,2026-12-24,23.3,17.91,30.32,"trend+mean-reversion (60d MA), 95% vol band",LOW
+AMPR,Ampere Auto,2026-12-25,23.34,17.78,30.63,"trend+mean-reversion (60d MA), 95% vol band",LOW
+AMPR,Ampere Auto,2026-12-26,23.37,17.66,30.93,"trend+mean-reversion (60d MA), 95% vol band",LOW
+AMPR,Ampere Auto,2026-12-27,23.41,17.55,31.23,"trend+mean-reversion (60d MA), 95% vol band",LOW
+AMPR,Ampere Auto,2026-12-28,23.44,17.43,31.53,"trend+mean-reversion (60d MA), 95% vol band",LOW
+AMPR,Ampere Auto,2026-12-29,23.48,17.33,31.82,"trend+mean-reversion (60d MA), 95% vol band",LOW
+AMPR,Ampere Auto,2026-12-30,23.51,17.22,32.1,"trend+mean-reversion (60d MA), 95% vol band",LOW
+AMPR,Ampere Auto,2026-12-31,23.55,17.12,32.39,"trend+mean-reversion (60d MA), 95% vol band",LOW
+AMPR,Ampere Auto,2027-01-01,23.58,17.02,32.67,"trend+mean-reversion (60d MA), 95% vol band",LOW
+AMPR,Ampere Auto,2027-01-02,23.62,16.93,32.95,"trend+mean-reversion (60d MA), 95% vol band",LOW
+AMPR,Ampere Auto,2027-01-03,23.65,16.84,33.23,"trend+mean-reversion (60d MA), 95% vol band",LOW
+AMPR,Ampere Auto,2027-01-04,23.69,16.75,33.5,"trend+mean-reversion (60d MA), 95% vol band",LOW
+AMPR,Ampere Auto,2027-01-05,23.72,16.67,33.77,"trend+mean-reversion (60d MA), 95% vol band",LOW
+AMPR,Ampere Auto,2027-01-06,23.76,16.58,34.04,"trend+mean-reversion (60d MA), 95% vol band",LOW
+AMPR,Ampere Auto,2027-01-07,23.8,16.5,34.31,"trend+mean-reversion (60d MA), 95% vol band",LOW
+AMPR,Ampere Auto,2027-01-08,23.83,16.42,34.58,"trend+mean-reversion (60d MA), 95% vol band",LOW
+CHPF,ChipFoundry Co,2026-12-10,42.81,41.06,44.62,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+CHPF,ChipFoundry Co,2026-12-11,42.82,40.37,45.42,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+CHPF,ChipFoundry Co,2026-12-12,42.84,39.86,46.04,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+CHPF,ChipFoundry Co,2026-12-13,42.85,39.43,46.57,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+CHPF,ChipFoundry Co,2026-12-14,42.87,39.06,47.05,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+CHPF,ChipFoundry Co,2026-12-15,42.88,38.72,47.48,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+CHPF,ChipFoundry Co,2026-12-16,42.9,38.42,47.89,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+CHPF,ChipFoundry Co,2026-12-17,42.91,38.14,48.27,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+CHPF,ChipFoundry Co,2026-12-18,42.93,37.89,48.64,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+CHPF,ChipFoundry Co,2026-12-19,42.94,37.65,48.98,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+CHPF,ChipFoundry Co,2026-12-20,42.96,37.42,49.32,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+CHPF,ChipFoundry Co,2026-12-21,42.97,37.2,49.64,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+CHPF,ChipFoundry Co,2026-12-22,42.99,37.0,49.95,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+CHPF,ChipFoundry Co,2026-12-23,43.0,36.8,50.25,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+CHPF,ChipFoundry Co,2026-12-24,43.02,36.61,50.55,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+CHPF,ChipFoundry Co,2026-12-25,43.03,36.43,50.83,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+CHPF,ChipFoundry Co,2026-12-26,43.05,36.26,51.11,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+CHPF,ChipFoundry Co,2026-12-27,43.06,36.09,51.38,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+CHPF,ChipFoundry Co,2026-12-28,43.08,35.93,51.65,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+CHPF,ChipFoundry Co,2026-12-29,43.09,35.77,51.91,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+CHPF,ChipFoundry Co,2026-12-30,43.11,35.62,52.17,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+CHPF,ChipFoundry Co,2026-12-31,43.13,35.48,52.43,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+CHPF,ChipFoundry Co,2027-01-01,43.14,35.33,52.67,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+CHPF,ChipFoundry Co,2027-01-02,43.16,35.19,52.92,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+CHPF,ChipFoundry Co,2027-01-03,43.17,35.06,53.16,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+CHPF,ChipFoundry Co,2027-01-04,43.19,34.93,53.4,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+CHPF,ChipFoundry Co,2027-01-05,43.2,34.8,53.64,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+CHPF,ChipFoundry Co,2027-01-06,43.22,34.67,53.87,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+CHPF,ChipFoundry Co,2027-01-07,43.23,34.55,54.1,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+CHPF,ChipFoundry Co,2027-01-08,43.25,34.43,54.33,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+CLHV,CloudHaven Inc,2026-12-10,379.33,364.33,394.95,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLHV,CloudHaven Inc,2026-12-11,379.76,358.7,402.06,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLHV,CloudHaven Inc,2026-12-12,380.19,354.53,407.71,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLHV,CloudHaven Inc,2026-12-13,380.63,351.12,412.61,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLHV,CloudHaven Inc,2026-12-14,381.06,348.19,417.03,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLHV,CloudHaven Inc,2026-12-15,381.49,345.6,421.12,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLHV,CloudHaven Inc,2026-12-16,381.93,343.26,424.95,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLHV,CloudHaven Inc,2026-12-17,382.36,341.13,428.58,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLHV,CloudHaven Inc,2026-12-18,382.8,339.16,432.05,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLHV,CloudHaven Inc,2026-12-19,383.23,337.33,435.38,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLHV,CloudHaven Inc,2026-12-20,383.67,335.62,438.6,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLHV,CloudHaven Inc,2026-12-21,384.1,334.01,441.72,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLHV,CloudHaven Inc,2026-12-22,384.54,332.48,444.75,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLHV,CloudHaven Inc,2026-12-23,384.98,331.04,447.71,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLHV,CloudHaven Inc,2026-12-24,385.42,329.66,450.6,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLHV,CloudHaven Inc,2026-12-25,385.85,328.35,453.43,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLHV,CloudHaven Inc,2026-12-26,386.29,327.1,456.21,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLHV,CloudHaven Inc,2026-12-27,386.73,325.89,458.93,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLHV,CloudHaven Inc,2026-12-28,387.17,324.74,461.61,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLHV,CloudHaven Inc,2026-12-29,387.61,323.62,464.26,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLHV,CloudHaven Inc,2026-12-30,388.05,322.55,466.86,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLHV,CloudHaven Inc,2026-12-31,388.5,321.52,469.43,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLHV,CloudHaven Inc,2027-01-01,388.94,320.52,471.96,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLHV,CloudHaven Inc,2027-01-02,389.38,319.55,474.47,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLHV,CloudHaven Inc,2027-01-03,389.82,318.61,476.95,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLHV,CloudHaven Inc,2027-01-04,390.27,317.7,479.41,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLHV,CloudHaven Inc,2027-01-05,390.71,316.82,481.84,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLHV,CloudHaven Inc,2027-01-06,391.15,315.96,484.24,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLHV,CloudHaven Inc,2027-01-07,391.6,315.13,486.63,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLHV,CloudHaven Inc,2027-01-08,392.04,314.32,489.0,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLVT,CellVita Pharma,2026-12-10,202.18,196.04,208.52,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLVT,CellVita Pharma,2026-12-11,202.43,193.79,211.46,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLVT,CellVita Pharma,2026-12-12,202.67,192.13,213.8,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLVT,CellVita Pharma,2026-12-13,202.92,190.78,215.83,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLVT,CellVita Pharma,2026-12-14,203.16,189.62,217.67,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLVT,CellVita Pharma,2026-12-15,203.41,188.61,219.38,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLVT,CellVita Pharma,2026-12-16,203.66,187.7,220.97,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLVT,CellVita Pharma,2026-12-17,203.9,186.87,222.49,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLVT,CellVita Pharma,2026-12-18,204.15,186.11,223.94,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLVT,CellVita Pharma,2026-12-19,204.4,185.4,225.34,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLVT,CellVita Pharma,2026-12-20,204.64,184.74,226.69,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLVT,CellVita Pharma,2026-12-21,204.89,184.13,228.0,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLVT,CellVita Pharma,2026-12-22,205.14,183.55,229.27,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLVT,CellVita Pharma,2026-12-23,205.39,183.0,230.52,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLVT,CellVita Pharma,2026-12-24,205.64,182.48,231.73,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLVT,CellVita Pharma,2026-12-25,205.89,181.99,232.92,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLVT,CellVita Pharma,2026-12-26,206.13,181.52,234.09,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLVT,CellVita Pharma,2026-12-27,206.38,181.07,235.24,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLVT,CellVita Pharma,2026-12-28,206.63,180.64,236.37,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLVT,CellVita Pharma,2026-12-29,206.88,180.23,237.49,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLVT,CellVita Pharma,2026-12-30,207.13,179.83,238.58,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLVT,CellVita Pharma,2026-12-31,207.38,179.45,239.67,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLVT,CellVita Pharma,2027-01-01,207.64,179.08,240.74,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLVT,CellVita Pharma,2027-01-02,207.89,178.73,241.8,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLVT,CellVita Pharma,2027-01-03,208.14,178.39,242.85,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLVT,CellVita Pharma,2027-01-04,208.39,178.06,243.89,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLVT,CellVita Pharma,2027-01-05,208.64,177.74,244.91,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLVT,CellVita Pharma,2027-01-06,208.9,177.44,245.93,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLVT,CellVita Pharma,2027-01-07,209.15,177.14,246.94,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+CLVT,CellVita Pharma,2027-01-08,209.4,176.85,247.94,"trend+mean-reversion (60d MA), 95% vol band",HIGH
+DTFL,DataFlow Systems,2026-12-10,48.54,45.96,51.27,"trend+mean-reversion (60d MA), 95% vol band",LOW
+DTFL,DataFlow Systems,2026-12-11,48.59,44.97,52.49,"trend+mean-reversion (60d MA), 95% vol band",LOW
+DTFL,DataFlow Systems,2026-12-12,48.63,44.24,53.46,"trend+mean-reversion (60d MA), 95% vol band",LOW
+DTFL,DataFlow Systems,2026-12-13,48.68,43.64,54.3,"trend+mean-reversion (60d MA), 95% vol band",LOW
+DTFL,DataFlow Systems,2026-12-14,48.72,43.12,55.06,"trend+mean-reversion (60d MA), 95% vol band",LOW
+DTFL,DataFlow Systems,2026-12-15,48.77,42.66,55.75,"trend+mean-reversion (60d MA), 95% vol band",LOW
+DTFL,DataFlow Systems,2026-12-16,48.81,42.24,56.41,"trend+mean-reversion (60d MA), 95% vol band",LOW
+DTFL,DataFlow Systems,2026-12-17,48.86,41.86,57.03,"trend+mean-reversion (60d MA), 95% vol band",LOW
+DTFL,DataFlow Systems,2026-12-18,48.9,41.51,57.62,"trend+mean-reversion (60d MA), 95% vol band",LOW
+DTFL,DataFlow Systems,2026-12-19,48.95,41.18,58.18,"trend+mean-reversion (60d MA), 95% vol band",LOW
+DTFL,DataFlow Systems,2026-12-20,48.99,40.87,58.73,"trend+mean-reversion (60d MA), 95% vol band",LOW
+DTFL,DataFlow Systems,2026-12-21,49.04,40.58,59.26,"trend+mean-reversion (60d MA), 95% vol band",LOW
+DTFL,DataFlow Systems,2026-12-22,49.08,40.3,59.77,"trend+mean-reversion (60d MA), 95% vol band",LOW
+DTFL,DataFlow Systems,2026-12-23,49.13,40.04,60.28,"trend+mean-reversion (60d MA), 95% vol band",LOW
+DTFL,DataFlow Systems,2026-12-24,49.17,39.79,60.77,"trend+mean-reversion (60d MA), 95% vol band",LOW
+DTFL,DataFlow Systems,2026-12-25,49.22,39.55,61.25,"trend+mean-reversion (60d MA), 95% vol band",LOW
+DTFL,DataFlow Systems,2026-12-26,49.26,39.32,61.72,"trend+mean-reversion (60d MA), 95% vol band",LOW
+DTFL,DataFlow Systems,2026-12-27,49.31,39.1,62.18,"trend+mean-reversion (60d MA), 95% vol band",LOW
+DTFL,DataFlow Systems,2026-12-28,49.35,38.89,62.63,"trend+mean-reversion (60d MA), 95% vol band",LOW
+DTFL,DataFlow Systems,2026-12-29,49.4,38.69,63.08,"trend+mean-reversion (60d MA), 95% vol band",LOW
+DTFL,DataFlow Systems,2026-12-30,49.44,38.49,63.52,"trend+mean-reversion (60d MA), 95% vol band",LOW
+DTFL,DataFlow Systems,2026-12-31,49.49,38.3,63.95,"trend+mean-reversion (60d MA), 95% vol band",LOW
+DTFL,DataFlow Systems,2027-01-01,49.53,38.11,64.38,"trend+mean-reversion (60d MA), 95% vol band",LOW
+DTFL,DataFlow Systems,2027-01-02,49.58,37.93,64.8,"trend+mean-reversion (60d MA), 95% vol band",LOW
+DTFL,DataFlow Systems,2027-01-03,49.63,37.76,65.22,"trend+mean-reversion (60d MA), 95% vol band",LOW
+DTFL,DataFlow Systems,2027-01-04,49.67,37.59,65.64,"trend+mean-reversion (60d MA), 95% vol band",LOW
+DTFL,DataFlow Systems,2027-01-05,49.72,37.42,66.05,"trend+mean-reversion (60d MA), 95% vol band",LOW
+DTFL,DataFlow Systems,2027-01-06,49.76,37.26,66.45,"trend+mean-reversion (60d MA), 95% vol band",LOW
+DTFL,DataFlow Systems,2027-01-07,49.81,37.11,66.86,"trend+mean-reversion (60d MA), 95% vol band",LOW
+DTFL,DataFlow Systems,2027-01-08,49.85,36.95,67.26,"trend+mean-reversion (60d MA), 95% vol band",LOW
+GGRD,GreenGrid Storage,2026-12-10,16.05,15.01,17.17,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+GGRD,GreenGrid Storage,2026-12-11,16.04,14.59,17.64,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+GGRD,GreenGrid Storage,2026-12-12,16.04,14.28,18.01,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+GGRD,GreenGrid Storage,2026-12-13,16.03,14.01,18.33,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+GGRD,GreenGrid Storage,2026-12-14,16.02,13.79,18.62,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+GGRD,GreenGrid Storage,2026-12-15,16.01,13.59,18.87,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+GGRD,GreenGrid Storage,2026-12-16,16.01,13.4,19.12,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+GGRD,GreenGrid Storage,2026-12-17,16.0,13.23,19.34,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+GGRD,GreenGrid Storage,2026-12-18,15.99,13.07,19.56,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+GGRD,GreenGrid Storage,2026-12-19,15.98,12.93,19.76,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+GGRD,GreenGrid Storage,2026-12-20,15.97,12.79,19.96,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+GGRD,GreenGrid Storage,2026-12-21,15.97,12.65,20.15,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+GGRD,GreenGrid Storage,2026-12-22,15.96,12.53,20.33,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+GGRD,GreenGrid Storage,2026-12-23,15.95,12.41,20.51,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+GGRD,GreenGrid Storage,2026-12-24,15.94,12.29,20.68,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+GGRD,GreenGrid Storage,2026-12-25,15.94,12.18,20.84,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+GGRD,GreenGrid Storage,2026-12-26,15.93,12.08,21.01,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+GGRD,GreenGrid Storage,2026-12-27,15.92,11.97,21.17,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+GGRD,GreenGrid Storage,2026-12-28,15.91,11.88,21.32,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+GGRD,GreenGrid Storage,2026-12-29,15.9,11.78,21.47,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+GGRD,GreenGrid Storage,2026-12-30,15.9,11.69,21.62,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+GGRD,GreenGrid Storage,2026-12-31,15.89,11.6,21.77,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+GGRD,GreenGrid Storage,2027-01-01,15.88,11.51,21.91,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+GGRD,GreenGrid Storage,2027-01-02,15.87,11.42,22.05,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+GGRD,GreenGrid Storage,2027-01-03,15.87,11.34,22.19,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+GGRD,GreenGrid Storage,2027-01-04,15.86,11.26,22.33,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+GGRD,GreenGrid Storage,2027-01-05,15.85,11.18,22.47,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+GGRD,GreenGrid Storage,2027-01-06,15.84,11.11,22.6,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+GGRD,GreenGrid Storage,2027-01-07,15.83,11.03,22.73,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+GGRD,GreenGrid Storage,2027-01-08,15.83,10.96,22.86,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+GNCR,GeneCure Therapeutics,2026-12-10,66.19,61.55,71.17,"trend+mean-reversion (60d MA), 95% vol band",LOW
+GNCR,GeneCure Therapeutics,2026-12-11,66.16,59.71,73.32,"trend+mean-reversion (60d MA), 95% vol band",LOW
+GNCR,GeneCure Therapeutics,2026-12-12,66.14,58.33,75.01,"trend+mean-reversion (60d MA), 95% vol band",LOW
+GNCR,GeneCure Therapeutics,2026-12-13,66.12,57.18,76.46,"trend+mean-reversion (60d MA), 95% vol band",LOW
+GNCR,GeneCure Therapeutics,2026-12-14,66.1,56.19,77.75,"trend+mean-reversion (60d MA), 95% vol band",LOW
+GNCR,GeneCure Therapeutics,2026-12-15,66.08,55.31,78.94,"trend+mean-reversion (60d MA), 95% vol band",LOW
+GNCR,GeneCure Therapeutics,2026-12-16,66.05,54.51,80.04,"trend+mean-reversion (60d MA), 95% vol band",LOW
+GNCR,GeneCure Therapeutics,2026-12-17,66.03,53.77,81.09,"trend+mean-reversion (60d MA), 95% vol band",LOW
+GNCR,GeneCure Therapeutics,2026-12-18,66.01,53.09,82.07,"trend+mean-reversion (60d MA), 95% vol band",LOW
+GNCR,GeneCure Therapeutics,2026-12-19,65.99,52.45,83.02,"trend+mean-reversion (60d MA), 95% vol band",LOW
+GNCR,GeneCure Therapeutics,2026-12-20,65.96,51.84,83.93,"trend+mean-reversion (60d MA), 95% vol band",LOW
+GNCR,GeneCure Therapeutics,2026-12-21,65.94,51.27,84.8,"trend+mean-reversion (60d MA), 95% vol band",LOW
+GNCR,GeneCure Therapeutics,2026-12-22,65.92,50.73,85.65,"trend+mean-reversion (60d MA), 95% vol band",LOW
+GNCR,GeneCure Therapeutics,2026-12-23,65.9,50.22,86.47,"trend+mean-reversion (60d MA), 95% vol band",LOW
+GNCR,GeneCure Therapeutics,2026-12-24,65.87,49.72,87.27,"trend+mean-reversion (60d MA), 95% vol band",LOW
+GNCR,GeneCure Therapeutics,2026-12-25,65.85,49.25,88.05,"trend+mean-reversion (60d MA), 95% vol band",LOW
+GNCR,GeneCure Therapeutics,2026-12-26,65.83,48.8,88.81,"trend+mean-reversion (60d MA), 95% vol band",LOW
+GNCR,GeneCure Therapeutics,2026-12-27,65.81,48.36,89.55,"trend+mean-reversion (60d MA), 95% vol band",LOW
+GNCR,GeneCure Therapeutics,2026-12-28,65.78,47.93,90.28,"trend+mean-reversion (60d MA), 95% vol band",LOW
+GNCR,GeneCure Therapeutics,2026-12-29,65.76,47.53,90.99,"trend+mean-reversion (60d MA), 95% vol band",LOW
+GNCR,GeneCure Therapeutics,2026-12-30,65.74,47.13,91.7,"trend+mean-reversion (60d MA), 95% vol band",LOW
+GNCR,GeneCure Therapeutics,2026-12-31,65.72,46.75,92.38,"trend+mean-reversion (60d MA), 95% vol band",LOW
+GNCR,GeneCure Therapeutics,2027-01-01,65.69,46.37,93.06,"trend+mean-reversion (60d MA), 95% vol band",LOW
+GNCR,GeneCure Therapeutics,2027-01-02,65.67,46.01,93.73,"trend+mean-reversion (60d MA), 95% vol band",LOW
+GNCR,GeneCure Therapeutics,2027-01-03,65.65,45.66,94.39,"trend+mean-reversion (60d MA), 95% vol band",LOW
+GNCR,GeneCure Therapeutics,2027-01-04,65.63,45.32,95.04,"trend+mean-reversion (60d MA), 95% vol band",LOW
+GNCR,GeneCure Therapeutics,2027-01-05,65.6,44.98,95.68,"trend+mean-reversion (60d MA), 95% vol band",LOW
+GNCR,GeneCure Therapeutics,2027-01-06,65.58,44.66,96.31,"trend+mean-reversion (60d MA), 95% vol band",LOW
+GNCR,GeneCure Therapeutics,2027-01-07,65.56,44.34,96.93,"trend+mean-reversion (60d MA), 95% vol band",LOW
+GNCR,GeneCure Therapeutics,2027-01-08,65.54,44.03,97.55,"trend+mean-reversion (60d MA), 95% vol band",LOW
+HLXB,Helix Bio,2026-12-10,8.39,7.79,9.04,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+HLXB,Helix Bio,2026-12-11,8.37,7.54,9.3,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+HLXB,Helix Bio,2026-12-12,8.36,7.34,9.51,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+HLXB,Helix Bio,2026-12-13,8.34,7.18,9.68,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+HLXB,Helix Bio,2026-12-14,8.32,7.04,9.83,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+HLXB,Helix Bio,2026-12-15,8.3,6.92,9.96,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+HLXB,Helix Bio,2026-12-16,8.28,6.8,10.09,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+HLXB,Helix Bio,2026-12-17,8.26,6.69,10.2,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+HLXB,Helix Bio,2026-12-18,8.25,6.59,10.31,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+HLXB,Helix Bio,2026-12-19,8.23,6.5,10.42,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+HLXB,Helix Bio,2026-12-20,8.21,6.41,10.51,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+HLXB,Helix Bio,2026-12-21,8.19,6.33,10.61,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+HLXB,Helix Bio,2026-12-22,8.18,6.25,10.7,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+HLXB,Helix Bio,2026-12-23,8.16,6.17,10.78,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+HLXB,Helix Bio,2026-12-24,8.14,6.1,10.86,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+HLXB,Helix Bio,2026-12-25,8.12,6.03,10.94,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+HLXB,Helix Bio,2026-12-26,8.1,5.96,11.02,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+HLXB,Helix Bio,2026-12-27,8.09,5.89,11.09,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+HLXB,Helix Bio,2026-12-28,8.07,5.83,11.17,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+HLXB,Helix Bio,2026-12-29,8.05,5.77,11.24,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+HLXB,Helix Bio,2026-12-30,8.03,5.71,11.31,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+HLXB,Helix Bio,2026-12-31,8.02,5.65,11.37,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+HLXB,Helix Bio,2027-01-01,8.0,5.59,11.44,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+HLXB,Helix Bio,2027-01-02,7.98,5.54,11.5,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+HLXB,Helix Bio,2027-01-03,7.96,5.49,11.56,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+HLXB,Helix Bio,2027-01-04,7.95,5.43,11.62,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+HLXB,Helix Bio,2027-01-05,7.93,5.38,11.68,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+HLXB,Helix Bio,2027-01-06,7.91,5.33,11.74,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+HLXB,Helix Bio,2027-01-07,7.9,5.28,11.79,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+HLXB,Helix Bio,2027-01-08,7.88,5.24,11.85,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+LDGL,LedgerLink,2026-12-10,20.87,18.89,23.05,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+LDGL,LedgerLink,2026-12-11,20.91,18.16,24.06,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+LDGL,LedgerLink,2026-12-12,20.94,17.63,24.88,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+LDGL,LedgerLink,2026-12-13,20.98,17.2,25.6,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+LDGL,LedgerLink,2026-12-14,21.02,16.83,26.25,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+LDGL,LedgerLink,2026-12-15,21.06,16.51,26.86,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+LDGL,LedgerLink,2026-12-16,21.1,16.22,27.44,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+LDGL,LedgerLink,2026-12-17,21.13,15.95,27.99,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+LDGL,LedgerLink,2026-12-18,21.17,15.71,28.53,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+LDGL,LedgerLink,2026-12-19,21.21,15.49,29.04,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+LDGL,LedgerLink,2026-12-20,21.25,15.28,29.55,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+LDGL,LedgerLink,2026-12-21,21.29,15.09,30.04,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+LDGL,LedgerLink,2026-12-22,21.33,14.9,30.52,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+LDGL,LedgerLink,2026-12-23,21.36,14.73,30.99,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+LDGL,LedgerLink,2026-12-24,21.4,14.56,31.45,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+LDGL,LedgerLink,2026-12-25,21.44,14.41,31.91,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+LDGL,LedgerLink,2026-12-26,21.48,14.26,32.36,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+LDGL,LedgerLink,2026-12-27,21.52,14.11,32.81,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+LDGL,LedgerLink,2026-12-28,21.56,13.98,33.25,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+LDGL,LedgerLink,2026-12-29,21.6,13.85,33.68,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+LDGL,LedgerLink,2026-12-30,21.64,13.72,34.12,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+LDGL,LedgerLink,2026-12-31,21.67,13.6,34.55,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+LDGL,LedgerLink,2027-01-01,21.71,13.48,34.97,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+LDGL,LedgerLink,2027-01-02,21.75,13.37,35.4,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+LDGL,LedgerLink,2027-01-03,21.79,13.26,35.82,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+LDGL,LedgerLink,2027-01-04,21.83,13.15,36.24,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+LDGL,LedgerLink,2027-01-05,21.87,13.05,36.66,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+LDGL,LedgerLink,2027-01-06,21.91,12.95,37.07,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+LDGL,LedgerLink,2027-01-07,21.95,12.85,37.49,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+LDGL,LedgerLink,2027-01-08,21.99,12.76,37.9,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+MKTN,MarketNest,2026-12-10,65.27,61.49,69.29,"trend+mean-reversion (60d MA), 95% vol band",LOW
+MKTN,MarketNest,2026-12-11,65.38,60.08,71.14,"trend+mean-reversion (60d MA), 95% vol band",LOW
+MKTN,MarketNest,2026-12-12,65.49,59.05,72.62,"trend+mean-reversion (60d MA), 95% vol band",LOW
+MKTN,MarketNest,2026-12-13,65.59,58.2,73.91,"trend+mean-reversion (60d MA), 95% vol band",LOW
+MKTN,MarketNest,2026-12-14,65.7,57.48,75.08,"trend+mean-reversion (60d MA), 95% vol band",LOW
+MKTN,MarketNest,2026-12-15,65.8,56.84,76.17,"trend+mean-reversion (60d MA), 95% vol band",LOW
+MKTN,MarketNest,2026-12-16,65.91,56.27,77.19,"trend+mean-reversion (60d MA), 95% vol band",LOW
+MKTN,MarketNest,2026-12-17,66.01,55.75,78.17,"trend+mean-reversion (60d MA), 95% vol band",LOW
+MKTN,MarketNest,2026-12-18,66.12,55.27,79.1,"trend+mean-reversion (60d MA), 95% vol band",LOW
+MKTN,MarketNest,2026-12-19,66.23,54.83,80.0,"trend+mean-reversion (60d MA), 95% vol band",LOW
+MKTN,MarketNest,2026-12-20,66.33,54.41,80.87,"trend+mean-reversion (60d MA), 95% vol band",LOW
+MKTN,MarketNest,2026-12-21,66.44,54.02,81.71,"trend+mean-reversion (60d MA), 95% vol band",LOW
+MKTN,MarketNest,2026-12-22,66.55,53.65,82.54,"trend+mean-reversion (60d MA), 95% vol band",LOW
+MKTN,MarketNest,2026-12-23,66.65,53.3,83.35,"trend+mean-reversion (60d MA), 95% vol band",LOW
+MKTN,MarketNest,2026-12-24,66.76,52.97,84.14,"trend+mean-reversion (60d MA), 95% vol band",LOW
+MKTN,MarketNest,2026-12-25,66.87,52.66,84.92,"trend+mean-reversion (60d MA), 95% vol band",LOW
+MKTN,MarketNest,2026-12-26,66.98,52.35,85.68,"trend+mean-reversion (60d MA), 95% vol band",LOW
+MKTN,MarketNest,2026-12-27,67.08,52.07,86.43,"trend+mean-reversion (60d MA), 95% vol band",LOW
+MKTN,MarketNest,2026-12-28,67.19,51.79,87.18,"trend+mean-reversion (60d MA), 95% vol band",LOW
+MKTN,MarketNest,2026-12-29,67.3,51.52,87.91,"trend+mean-reversion (60d MA), 95% vol band",LOW
+MKTN,MarketNest,2026-12-30,67.41,51.27,88.63,"trend+mean-reversion (60d MA), 95% vol band",LOW
+MKTN,MarketNest,2026-12-31,67.52,51.02,89.35,"trend+mean-reversion (60d MA), 95% vol band",LOW
+MKTN,MarketNest,2027-01-01,67.63,50.78,90.06,"trend+mean-reversion (60d MA), 95% vol band",LOW
+MKTN,MarketNest,2027-01-02,67.73,50.55,90.76,"trend+mean-reversion (60d MA), 95% vol band",LOW
+MKTN,MarketNest,2027-01-03,67.84,50.33,91.46,"trend+mean-reversion (60d MA), 95% vol band",LOW
+MKTN,MarketNest,2027-01-04,67.95,50.11,92.15,"trend+mean-reversion (60d MA), 95% vol band",LOW
+MKTN,MarketNest,2027-01-05,68.06,49.9,92.83,"trend+mean-reversion (60d MA), 95% vol band",LOW
+MKTN,MarketNest,2027-01-06,68.17,49.7,93.51,"trend+mean-reversion (60d MA), 95% vol band",LOW
+MKTN,MarketNest,2027-01-07,68.28,49.5,94.19,"trend+mean-reversion (60d MA), 95% vol band",LOW
+MKTN,MarketNest,2027-01-08,68.39,49.31,94.86,"trend+mean-reversion (60d MA), 95% vol band",LOW
+NRSF,NeuralSoft AI,2026-12-10,120.89,113.98,128.21,"trend+mean-reversion (60d MA), 95% vol band",LOW
+NRSF,NeuralSoft AI,2026-12-11,120.79,111.15,131.27,"trend+mean-reversion (60d MA), 95% vol band",LOW
+NRSF,NeuralSoft AI,2026-12-12,120.7,109.0,133.65,"trend+mean-reversion (60d MA), 95% vol band",LOW
+NRSF,NeuralSoft AI,2026-12-13,120.6,107.21,135.67,"trend+mean-reversion (60d MA), 95% vol band",LOW
+NRSF,NeuralSoft AI,2026-12-14,120.51,105.65,137.46,"trend+mean-reversion (60d MA), 95% vol band",LOW
+NRSF,NeuralSoft AI,2026-12-15,120.41,104.25,139.08,"trend+mean-reversion (60d MA), 95% vol band",LOW
+NRSF,NeuralSoft AI,2026-12-16,120.32,102.97,140.59,"trend+mean-reversion (60d MA), 95% vol band",LOW
+NRSF,NeuralSoft AI,2026-12-17,120.23,101.79,142.0,"trend+mean-reversion (60d MA), 95% vol band",LOW
+NRSF,NeuralSoft AI,2026-12-18,120.13,100.69,143.33,"trend+mean-reversion (60d MA), 95% vol band",LOW
+NRSF,NeuralSoft AI,2026-12-19,120.04,99.66,144.59,"trend+mean-reversion (60d MA), 95% vol band",LOW
+NRSF,NeuralSoft AI,2026-12-20,119.94,98.68,145.79,"trend+mean-reversion (60d MA), 95% vol band",LOW
+NRSF,NeuralSoft AI,2026-12-21,119.85,97.75,146.95,"trend+mean-reversion (60d MA), 95% vol band",LOW
+NRSF,NeuralSoft AI,2026-12-22,119.76,96.86,148.06,"trend+mean-reversion (60d MA), 95% vol band",LOW
+NRSF,NeuralSoft AI,2026-12-23,119.66,96.01,149.14,"trend+mean-reversion (60d MA), 95% vol band",LOW
+NRSF,NeuralSoft AI,2026-12-24,119.57,95.2,150.18,"trend+mean-reversion (60d MA), 95% vol band",LOW
+NRSF,NeuralSoft AI,2026-12-25,119.48,94.42,151.19,"trend+mean-reversion (60d MA), 95% vol band",LOW
+NRSF,NeuralSoft AI,2026-12-26,119.38,93.66,152.17,"trend+mean-reversion (60d MA), 95% vol band",LOW
+NRSF,NeuralSoft AI,2026-12-27,119.29,92.93,153.12,"trend+mean-reversion (60d MA), 95% vol band",LOW
+NRSF,NeuralSoft AI,2026-12-28,119.2,92.23,154.05,"trend+mean-reversion (60d MA), 95% vol band",LOW
+NRSF,NeuralSoft AI,2026-12-29,119.1,91.54,154.96,"trend+mean-reversion (60d MA), 95% vol band",LOW
+NRSF,NeuralSoft AI,2026-12-30,119.01,90.88,155.85,"trend+mean-reversion (60d MA), 95% vol band",LOW
+NRSF,NeuralSoft AI,2026-12-31,118.92,90.24,156.72,"trend+mean-reversion (60d MA), 95% vol band",LOW
+NRSF,NeuralSoft AI,2027-01-01,118.83,89.61,157.57,"trend+mean-reversion (60d MA), 95% vol band",LOW
+NRSF,NeuralSoft AI,2027-01-02,118.73,89.0,158.41,"trend+mean-reversion (60d MA), 95% vol band",LOW
+NRSF,NeuralSoft AI,2027-01-03,118.64,88.4,159.23,"trend+mean-reversion (60d MA), 95% vol band",LOW
+NRSF,NeuralSoft AI,2027-01-04,118.55,87.82,160.03,"trend+mean-reversion (60d MA), 95% vol band",LOW
+NRSF,NeuralSoft AI,2027-01-05,118.45,87.25,160.82,"trend+mean-reversion (60d MA), 95% vol band",LOW
+NRSF,NeuralSoft AI,2027-01-06,118.36,86.69,161.6,"trend+mean-reversion (60d MA), 95% vol band",LOW
+NRSF,NeuralSoft AI,2027-01-07,118.27,86.15,162.37,"trend+mean-reversion (60d MA), 95% vol band",LOW
+NRSF,NeuralSoft AI,2027-01-08,118.18,85.62,163.12,"trend+mean-reversion (60d MA), 95% vol band",LOW
+NVSC,Nova Semiconductors,2026-12-10,515.31,489.4,542.6,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+NVSC,Nova Semiconductors,2026-12-11,515.94,479.63,555.0,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+NVSC,Nova Semiconductors,2026-12-12,516.56,472.4,564.86,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+NVSC,Nova Semiconductors,2026-12-13,517.19,466.47,573.42,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+NVSC,Nova Semiconductors,2026-12-14,517.81,461.38,581.15,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+NVSC,Nova Semiconductors,2026-12-15,518.44,456.88,588.29,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+NVSC,Nova Semiconductors,2026-12-16,519.07,452.83,595.0,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+NVSC,Nova Semiconductors,2026-12-17,519.7,449.12,601.36,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+NVSC,Nova Semiconductors,2026-12-18,520.33,445.7,607.45,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+NVSC,Nova Semiconductors,2026-12-19,520.96,442.52,613.3,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+NVSC,Nova Semiconductors,2026-12-20,521.59,439.54,618.95,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+NVSC,Nova Semiconductors,2026-12-21,522.22,436.74,624.43,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+NVSC,Nova Semiconductors,2026-12-22,522.85,434.08,629.77,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+NVSC,Nova Semiconductors,2026-12-23,523.48,431.57,634.98,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+NVSC,Nova Semiconductors,2026-12-24,524.12,429.17,640.07,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+NVSC,Nova Semiconductors,2026-12-25,524.75,426.89,645.06,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+NVSC,Nova Semiconductors,2026-12-26,525.39,424.7,649.95,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+NVSC,Nova Semiconductors,2026-12-27,526.02,422.6,654.77,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+NVSC,Nova Semiconductors,2026-12-28,526.66,420.58,659.51,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+NVSC,Nova Semiconductors,2026-12-29,527.3,418.63,664.17,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+NVSC,Nova Semiconductors,2026-12-30,527.94,416.76,668.78,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+NVSC,Nova Semiconductors,2026-12-31,528.58,414.95,673.33,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+NVSC,Nova Semiconductors,2027-01-01,529.22,413.2,677.82,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+NVSC,Nova Semiconductors,2027-01-02,529.86,411.5,682.26,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+NVSC,Nova Semiconductors,2027-01-03,530.5,409.86,686.66,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+NVSC,Nova Semiconductors,2027-01-04,531.14,408.26,691.01,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+NVSC,Nova Semiconductors,2027-01-05,531.79,406.71,695.32,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+NVSC,Nova Semiconductors,2027-01-06,532.43,405.2,699.6,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+NVSC,Nova Semiconductors,2027-01-07,533.07,403.74,703.84,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+NVSC,Nova Semiconductors,2027-01-08,533.72,402.31,708.05,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+ORBW,OrbitWorks,2026-12-10,290.33,273.88,307.77,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+ORBW,OrbitWorks,2026-12-11,289.82,266.87,314.74,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+ORBW,OrbitWorks,2026-12-12,289.31,261.5,320.07,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+ORBW,OrbitWorks,2026-12-13,288.8,256.99,324.54,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+ORBW,OrbitWorks,2026-12-14,288.29,253.03,328.46,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+ORBW,OrbitWorks,2026-12-15,287.78,249.46,331.99,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+ORBW,OrbitWorks,2026-12-16,287.28,246.19,335.23,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+ORBW,OrbitWorks,2026-12-17,286.77,243.15,338.22,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+ORBW,OrbitWorks,2026-12-18,286.27,240.31,341.02,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+ORBW,OrbitWorks,2026-12-19,285.77,237.62,343.66,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+ORBW,OrbitWorks,2026-12-20,285.26,235.08,346.16,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+ORBW,OrbitWorks,2026-12-21,284.76,232.65,348.54,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+ORBW,OrbitWorks,2026-12-22,284.26,230.34,350.81,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+ORBW,OrbitWorks,2026-12-23,283.76,228.11,352.98,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+ORBW,OrbitWorks,2026-12-24,283.26,225.97,355.07,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+ORBW,OrbitWorks,2026-12-25,282.76,223.91,357.09,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+ORBW,OrbitWorks,2026-12-26,282.27,221.92,359.03,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+ORBW,OrbitWorks,2026-12-27,281.77,219.99,360.9,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+ORBW,OrbitWorks,2026-12-28,281.28,218.12,362.72,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+ORBW,OrbitWorks,2026-12-29,280.78,216.3,364.48,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+ORBW,OrbitWorks,2026-12-30,280.29,214.53,366.19,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+ORBW,OrbitWorks,2026-12-31,279.79,212.81,367.86,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+ORBW,OrbitWorks,2027-01-01,279.3,211.14,369.48,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+ORBW,OrbitWorks,2027-01-02,278.81,209.5,371.05,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+ORBW,OrbitWorks,2027-01-03,278.32,207.9,372.59,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+ORBW,OrbitWorks,2027-01-04,277.83,206.34,374.09,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+ORBW,OrbitWorks,2027-01-05,277.34,204.81,375.55,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+ORBW,OrbitWorks,2027-01-06,276.85,203.32,376.98,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+ORBW,OrbitWorks,2027-01-07,276.37,201.86,378.38,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+ORBW,OrbitWorks,2027-01-08,275.88,200.42,379.75,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+PYBR,PayBridge,2026-12-10,35.31,33.48,37.25,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+PYBR,PayBridge,2026-12-11,35.3,32.73,38.06,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+PYBR,PayBridge,2026-12-12,35.28,32.17,38.69,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+PYBR,PayBridge,2026-12-13,35.26,31.69,39.23,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+PYBR,PayBridge,2026-12-14,35.24,31.28,39.7,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+PYBR,PayBridge,2026-12-15,35.23,30.91,40.14,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+PYBR,PayBridge,2026-12-16,35.21,30.58,40.54,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+PYBR,PayBridge,2026-12-17,35.19,30.27,40.92,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+PYBR,PayBridge,2026-12-18,35.17,29.97,41.27,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+PYBR,PayBridge,2026-12-19,35.16,29.7,41.61,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+PYBR,PayBridge,2026-12-20,35.14,29.44,41.93,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+PYBR,PayBridge,2026-12-21,35.12,29.2,42.25,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+PYBR,PayBridge,2026-12-22,35.1,28.97,42.54,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+PYBR,PayBridge,2026-12-23,35.09,28.74,42.83,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+PYBR,PayBridge,2026-12-24,35.07,28.53,43.11,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+PYBR,PayBridge,2026-12-25,35.05,28.32,43.38,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+PYBR,PayBridge,2026-12-26,35.03,28.12,43.65,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+PYBR,PayBridge,2026-12-27,35.02,27.93,43.91,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+PYBR,PayBridge,2026-12-28,35.0,27.74,44.16,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+PYBR,PayBridge,2026-12-29,34.98,27.56,44.4,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+PYBR,PayBridge,2026-12-30,34.97,27.39,44.64,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+PYBR,PayBridge,2026-12-31,34.95,27.22,44.88,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+PYBR,PayBridge,2027-01-01,34.93,27.05,45.11,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+PYBR,PayBridge,2027-01-02,34.91,26.89,45.33,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+PYBR,PayBridge,2027-01-03,34.9,26.73,45.56,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+PYBR,PayBridge,2027-01-04,34.88,26.58,45.77,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+PYBR,PayBridge,2027-01-05,34.86,26.43,45.99,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+PYBR,PayBridge,2027-01-06,34.85,26.28,46.2,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+PYBR,PayBridge,2027-01-07,34.83,26.14,46.41,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+PYBR,PayBridge,2027-01-08,34.81,26.0,46.62,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+QCLB,QuantumChip Labs,2026-12-10,422.51,393.25,453.95,"trend+mean-reversion (60d MA), 95% vol band",LOW
+QCLB,QuantumChip Labs,2026-12-11,423.27,382.41,468.49,"trend+mean-reversion (60d MA), 95% vol band",LOW
+QCLB,QuantumChip Labs,2026-12-12,424.04,374.46,480.17,"trend+mean-reversion (60d MA), 95% vol band",LOW
+QCLB,QuantumChip Labs,2026-12-13,424.8,367.99,490.38,"trend+mean-reversion (60d MA), 95% vol band",LOW
+QCLB,QuantumChip Labs,2026-12-14,425.57,362.46,499.65,"trend+mean-reversion (60d MA), 95% vol band",LOW
+QCLB,QuantumChip Labs,2026-12-15,426.33,357.6,508.28,"trend+mean-reversion (60d MA), 95% vol band",LOW
+QCLB,QuantumChip Labs,2026-12-16,427.1,353.23,516.42,"trend+mean-reversion (60d MA), 95% vol band",LOW
+QCLB,QuantumChip Labs,2026-12-17,427.87,349.26,524.18,"trend+mean-reversion (60d MA), 95% vol band",LOW
+QCLB,QuantumChip Labs,2026-12-18,428.64,345.6,531.63,"trend+mean-reversion (60d MA), 95% vol band",LOW
+QCLB,QuantumChip Labs,2026-12-19,429.42,342.22,538.83,"trend+mean-reversion (60d MA), 95% vol band",LOW
+QCLB,QuantumChip Labs,2026-12-20,430.19,339.06,545.82,"trend+mean-reversion (60d MA), 95% vol band",LOW
+QCLB,QuantumChip Labs,2026-12-21,430.96,336.09,552.62,"trend+mean-reversion (60d MA), 95% vol band",LOW
+QCLB,QuantumChip Labs,2026-12-22,431.74,333.3,559.27,"trend+mean-reversion (60d MA), 95% vol band",LOW
+QCLB,QuantumChip Labs,2026-12-23,432.52,330.65,565.77,"trend+mean-reversion (60d MA), 95% vol band",LOW
+QCLB,QuantumChip Labs,2026-12-24,433.3,328.14,572.16,"trend+mean-reversion (60d MA), 95% vol band",LOW
+QCLB,QuantumChip Labs,2026-12-25,434.08,325.75,578.44,"trend+mean-reversion (60d MA), 95% vol band",LOW
+QCLB,QuantumChip Labs,2026-12-26,434.86,323.46,584.63,"trend+mean-reversion (60d MA), 95% vol band",LOW
+QCLB,QuantumChip Labs,2026-12-27,435.65,321.28,590.73,"trend+mean-reversion (60d MA), 95% vol band",LOW
+QCLB,QuantumChip Labs,2026-12-28,436.43,319.18,596.75,"trend+mean-reversion (60d MA), 95% vol band",LOW
+QCLB,QuantumChip Labs,2026-12-29,437.22,317.17,602.71,"trend+mean-reversion (60d MA), 95% vol band",LOW
+QCLB,QuantumChip Labs,2026-12-30,438.01,315.23,608.6,"trend+mean-reversion (60d MA), 95% vol band",LOW
+QCLB,QuantumChip Labs,2026-12-31,438.8,313.37,614.44,"trend+mean-reversion (60d MA), 95% vol band",LOW
+QCLB,QuantumChip Labs,2027-01-01,439.59,311.56,620.22,"trend+mean-reversion (60d MA), 95% vol band",LOW
+QCLB,QuantumChip Labs,2027-01-02,440.38,309.82,625.95,"trend+mean-reversion (60d MA), 95% vol band",LOW
+QCLB,QuantumChip Labs,2027-01-03,441.17,308.14,631.65,"trend+mean-reversion (60d MA), 95% vol band",LOW
+QCLB,QuantumChip Labs,2027-01-04,441.97,306.51,637.3,"trend+mean-reversion (60d MA), 95% vol band",LOW
+QCLB,QuantumChip Labs,2027-01-05,442.77,304.93,642.91,"trend+mean-reversion (60d MA), 95% vol band",LOW
+QCLB,QuantumChip Labs,2027-01-06,443.56,303.39,648.5,"trend+mean-reversion (60d MA), 95% vol band",LOW
+QCLB,QuantumChip Labs,2027-01-07,444.36,301.9,654.05,"trend+mean-reversion (60d MA), 95% vol band",LOW
+QCLB,QuantumChip Labs,2027-01-08,445.17,300.46,659.57,"trend+mean-reversion (60d MA), 95% vol band",LOW
+SHSP,ShopSphere,2026-12-10,181.01,171.75,190.78,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SHSP,ShopSphere,2026-12-11,181.33,168.35,195.31,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SHSP,ShopSphere,2026-12-12,181.65,165.85,198.95,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SHSP,ShopSphere,2026-12-13,181.96,163.82,202.12,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SHSP,ShopSphere,2026-12-14,182.28,162.08,205.0,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SHSP,ShopSphere,2026-12-15,182.6,160.55,207.67,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SHSP,ShopSphere,2026-12-16,182.92,159.18,210.19,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SHSP,ShopSphere,2026-12-17,183.23,157.93,212.59,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SHSP,ShopSphere,2026-12-18,183.55,156.79,214.88,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SHSP,ShopSphere,2026-12-19,183.87,155.73,217.1,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SHSP,ShopSphere,2026-12-20,184.19,154.74,219.25,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SHSP,ShopSphere,2026-12-21,184.51,153.82,221.34,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SHSP,ShopSphere,2026-12-22,184.84,152.94,223.38,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SHSP,ShopSphere,2026-12-23,185.16,152.12,225.38,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SHSP,ShopSphere,2026-12-24,185.48,151.34,227.33,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SHSP,ShopSphere,2026-12-25,185.8,150.59,229.25,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SHSP,ShopSphere,2026-12-26,186.13,149.88,231.14,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SHSP,ShopSphere,2026-12-27,186.45,149.2,233.0,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SHSP,ShopSphere,2026-12-28,186.78,148.55,234.84,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SHSP,ShopSphere,2026-12-29,187.1,147.93,236.65,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SHSP,ShopSphere,2026-12-30,187.43,147.33,238.44,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SHSP,ShopSphere,2026-12-31,187.76,146.75,240.22,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SHSP,ShopSphere,2027-01-01,188.08,146.2,241.97,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SHSP,ShopSphere,2027-01-02,188.41,145.66,243.71,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SHSP,ShopSphere,2027-01-03,188.74,145.14,245.43,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SHSP,ShopSphere,2027-01-04,189.07,144.64,247.14,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SHSP,ShopSphere,2027-01-05,189.4,144.15,248.84,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SHSP,ShopSphere,2027-01-06,189.73,143.68,250.52,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SHSP,ShopSphere,2027-01-07,190.06,143.23,252.2,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SHSP,ShopSphere,2027-01-08,190.39,142.78,253.86,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SKFG,SkyForge Dynamics,2026-12-10,121.45,116.66,126.43,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SKFG,SkyForge Dynamics,2026-12-11,121.5,114.79,128.61,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SKFG,SkyForge Dynamics,2026-12-12,121.56,113.38,130.32,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SKFG,SkyForge Dynamics,2026-12-13,121.61,112.22,131.79,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SKFG,SkyForge Dynamics,2026-12-14,121.67,111.21,133.11,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SKFG,SkyForge Dynamics,2026-12-15,121.72,110.31,134.32,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SKFG,SkyForge Dynamics,2026-12-16,121.78,109.49,135.45,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SKFG,SkyForge Dynamics,2026-12-17,121.84,108.74,136.51,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SKFG,SkyForge Dynamics,2026-12-18,121.89,108.04,137.51,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SKFG,SkyForge Dynamics,2026-12-19,121.95,107.39,138.48,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SKFG,SkyForge Dynamics,2026-12-20,122.0,106.78,139.4,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SKFG,SkyForge Dynamics,2026-12-21,122.06,106.19,140.3,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SKFG,SkyForge Dynamics,2026-12-22,122.12,105.64,141.16,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SKFG,SkyForge Dynamics,2026-12-23,122.17,105.11,142.0,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SKFG,SkyForge Dynamics,2026-12-24,122.23,104.61,142.82,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SKFG,SkyForge Dynamics,2026-12-25,122.28,104.12,143.62,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SKFG,SkyForge Dynamics,2026-12-26,122.34,103.65,144.39,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SKFG,SkyForge Dynamics,2026-12-27,122.4,103.21,145.16,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SKFG,SkyForge Dynamics,2026-12-28,122.45,102.77,145.9,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SKFG,SkyForge Dynamics,2026-12-29,122.51,102.35,146.64,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SKFG,SkyForge Dynamics,2026-12-30,122.56,101.94,147.36,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SKFG,SkyForge Dynamics,2026-12-31,122.62,101.55,148.06,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SKFG,SkyForge Dynamics,2027-01-01,122.68,101.17,148.76,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SKFG,SkyForge Dynamics,2027-01-02,122.73,100.79,149.45,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SKFG,SkyForge Dynamics,2027-01-03,122.79,100.43,150.12,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SKFG,SkyForge Dynamics,2027-01-04,122.85,100.08,150.79,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SKFG,SkyForge Dynamics,2027-01-05,122.9,99.74,151.45,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SKFG,SkyForge Dynamics,2027-01-06,122.96,99.4,152.1,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SKFG,SkyForge Dynamics,2027-01-07,123.02,99.07,152.75,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SKFG,SkyForge Dynamics,2027-01-08,123.07,98.75,153.38,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SLPK,SolarPeak Energy,2026-12-10,32.15,30.56,33.82,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SLPK,SolarPeak Energy,2026-12-11,32.17,29.94,34.56,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SLPK,SolarPeak Energy,2026-12-12,32.19,29.48,35.14,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SLPK,SolarPeak Energy,2026-12-13,32.2,29.1,35.64,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SLPK,SolarPeak Energy,2026-12-14,32.22,28.77,36.09,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SLPK,SolarPeak Energy,2026-12-15,32.24,28.48,36.5,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SLPK,SolarPeak Energy,2026-12-16,32.26,28.21,36.89,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SLPK,SolarPeak Energy,2026-12-17,32.28,27.97,37.25,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SLPK,SolarPeak Energy,2026-12-18,32.3,27.74,37.6,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SLPK,SolarPeak Energy,2026-12-19,32.32,27.53,37.93,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SLPK,SolarPeak Energy,2026-12-20,32.33,27.33,38.25,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SLPK,SolarPeak Energy,2026-12-21,32.35,27.15,38.56,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SLPK,SolarPeak Energy,2026-12-22,32.37,26.97,38.86,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SLPK,SolarPeak Energy,2026-12-23,32.39,26.8,39.15,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SLPK,SolarPeak Energy,2026-12-24,32.41,26.64,39.43,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SLPK,SolarPeak Energy,2026-12-25,32.43,26.48,39.71,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SLPK,SolarPeak Energy,2026-12-26,32.45,26.33,39.98,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SLPK,SolarPeak Energy,2026-12-27,32.47,26.19,40.25,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SLPK,SolarPeak Energy,2026-12-28,32.48,26.05,40.51,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SLPK,SolarPeak Energy,2026-12-29,32.5,25.91,40.77,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SLPK,SolarPeak Energy,2026-12-30,32.52,25.78,41.02,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SLPK,SolarPeak Energy,2026-12-31,32.54,25.66,41.27,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SLPK,SolarPeak Energy,2027-01-01,32.56,25.54,41.51,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SLPK,SolarPeak Energy,2027-01-02,32.58,25.42,41.75,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SLPK,SolarPeak Energy,2027-01-03,32.6,25.3,41.99,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SLPK,SolarPeak Energy,2027-01-04,32.62,25.19,42.23,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SLPK,SolarPeak Energy,2027-01-05,32.63,25.08,42.46,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SLPK,SolarPeak Energy,2027-01-06,32.65,24.98,42.69,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SLPK,SolarPeak Energy,2027-01-07,32.67,24.87,42.92,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+SLPK,SolarPeak Energy,2027-01-08,32.69,24.77,43.14,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+VLDR,VoltDrive Motors,2026-12-10,203.97,190.28,218.65,"trend+mean-reversion (60d MA), 95% vol band",LOW
+VLDR,VoltDrive Motors,2026-12-11,203.93,184.84,224.99,"trend+mean-reversion (60d MA), 95% vol band",LOW
+VLDR,VoltDrive Motors,2026-12-12,203.88,180.77,229.96,"trend+mean-reversion (60d MA), 95% vol band",LOW
+VLDR,VoltDrive Motors,2026-12-13,203.84,177.39,234.23,"trend+mean-reversion (60d MA), 95% vol band",LOW
+VLDR,VoltDrive Motors,2026-12-14,203.79,174.47,238.05,"trend+mean-reversion (60d MA), 95% vol band",LOW
+VLDR,VoltDrive Motors,2026-12-15,203.75,171.86,241.55,"trend+mean-reversion (60d MA), 95% vol band",LOW
+VLDR,VoltDrive Motors,2026-12-16,203.7,169.5,244.82,"trend+mean-reversion (60d MA), 95% vol band",LOW
+VLDR,VoltDrive Motors,2026-12-17,203.66,167.32,247.89,"trend+mean-reversion (60d MA), 95% vol band",LOW
+VLDR,VoltDrive Motors,2026-12-18,203.61,165.3,250.81,"trend+mean-reversion (60d MA), 95% vol band",LOW
+VLDR,VoltDrive Motors,2026-12-19,203.57,163.41,253.59,"trend+mean-reversion (60d MA), 95% vol band",LOW
+VLDR,VoltDrive Motors,2026-12-20,203.52,161.63,256.27,"trend+mean-reversion (60d MA), 95% vol band",LOW
+VLDR,VoltDrive Motors,2026-12-21,203.48,159.95,258.85,"trend+mean-reversion (60d MA), 95% vol band",LOW
+VLDR,VoltDrive Motors,2026-12-22,203.43,158.35,261.35,"trend+mean-reversion (60d MA), 95% vol band",LOW
+VLDR,VoltDrive Motors,2026-12-23,203.39,156.82,263.78,"trend+mean-reversion (60d MA), 95% vol band",LOW
+VLDR,VoltDrive Motors,2026-12-24,203.34,155.37,266.14,"trend+mean-reversion (60d MA), 95% vol band",LOW
+VLDR,VoltDrive Motors,2026-12-25,203.3,153.97,268.44,"trend+mean-reversion (60d MA), 95% vol band",LOW
+VLDR,VoltDrive Motors,2026-12-26,203.25,152.62,270.68,"trend+mean-reversion (60d MA), 95% vol band",LOW
+VLDR,VoltDrive Motors,2026-12-27,203.21,151.32,272.88,"trend+mean-reversion (60d MA), 95% vol band",LOW
+VLDR,VoltDrive Motors,2026-12-28,203.16,150.07,275.03,"trend+mean-reversion (60d MA), 95% vol band",LOW
+VLDR,VoltDrive Motors,2026-12-29,203.12,148.86,277.14,"trend+mean-reversion (60d MA), 95% vol band",LOW
+VLDR,VoltDrive Motors,2026-12-30,203.07,147.69,279.22,"trend+mean-reversion (60d MA), 95% vol band",LOW
+VLDR,VoltDrive Motors,2026-12-31,203.03,146.56,281.25,"trend+mean-reversion (60d MA), 95% vol band",LOW
+VLDR,VoltDrive Motors,2027-01-01,202.98,145.46,283.26,"trend+mean-reversion (60d MA), 95% vol band",LOW
+VLDR,VoltDrive Motors,2027-01-02,202.94,144.39,285.23,"trend+mean-reversion (60d MA), 95% vol band",LOW
+VLDR,VoltDrive Motors,2027-01-03,202.89,143.34,287.18,"trend+mean-reversion (60d MA), 95% vol band",LOW
+VLDR,VoltDrive Motors,2027-01-04,202.85,142.33,289.1,"trend+mean-reversion (60d MA), 95% vol band",LOW
+VLDR,VoltDrive Motors,2027-01-05,202.8,141.34,290.99,"trend+mean-reversion (60d MA), 95% vol band",LOW
+VLDR,VoltDrive Motors,2027-01-06,202.76,140.38,292.86,"trend+mean-reversion (60d MA), 95% vol band",LOW
+VLDR,VoltDrive Motors,2027-01-07,202.71,139.44,294.71,"trend+mean-reversion (60d MA), 95% vol band",LOW
+VLDR,VoltDrive Motors,2027-01-08,202.67,138.52,296.53,"trend+mean-reversion (60d MA), 95% vol band",LOW
+WNDH,WindHarbor Power,2026-12-10,68.8,66.1,71.61,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+WNDH,WindHarbor Power,2026-12-11,68.86,65.07,72.87,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+WNDH,WindHarbor Power,2026-12-12,68.91,64.29,73.86,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+WNDH,WindHarbor Power,2026-12-13,68.96,63.66,74.71,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+WNDH,WindHarbor Power,2026-12-14,69.02,63.11,75.48,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+WNDH,WindHarbor Power,2026-12-15,69.07,62.62,76.18,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+WNDH,WindHarbor Power,2026-12-16,69.12,62.18,76.84,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+WNDH,WindHarbor Power,2026-12-17,69.18,61.77,77.47,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+WNDH,WindHarbor Power,2026-12-18,69.23,61.4,78.06,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+WNDH,WindHarbor Power,2026-12-19,69.28,61.05,78.63,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+WNDH,WindHarbor Power,2026-12-20,69.34,60.72,79.18,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+WNDH,WindHarbor Power,2026-12-21,69.39,60.41,79.71,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+WNDH,WindHarbor Power,2026-12-22,69.45,60.11,80.23,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+WNDH,WindHarbor Power,2026-12-23,69.5,59.83,80.73,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+WNDH,WindHarbor Power,2026-12-24,69.55,59.57,81.22,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+WNDH,WindHarbor Power,2026-12-25,69.61,59.31,81.69,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+WNDH,WindHarbor Power,2026-12-26,69.66,59.06,82.16,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+WNDH,WindHarbor Power,2026-12-27,69.72,58.83,82.62,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+WNDH,WindHarbor Power,2026-12-28,69.77,58.6,83.07,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+WNDH,WindHarbor Power,2026-12-29,69.82,58.38,83.51,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+WNDH,WindHarbor Power,2026-12-30,69.88,58.17,83.94,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+WNDH,WindHarbor Power,2026-12-31,69.93,57.96,84.37,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+WNDH,WindHarbor Power,2027-01-01,69.99,57.76,84.79,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+WNDH,WindHarbor Power,2027-01-02,70.04,57.57,85.21,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+WNDH,WindHarbor Power,2027-01-03,70.09,57.38,85.62,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+WNDH,WindHarbor Power,2027-01-04,70.15,57.2,86.03,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+WNDH,WindHarbor Power,2027-01-05,70.2,57.02,86.43,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+WNDH,WindHarbor Power,2027-01-06,70.26,56.85,86.83,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+WNDH,WindHarbor Power,2027-01-07,70.31,56.68,87.22,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM
+WNDH,WindHarbor Power,2027-01-08,70.37,56.52,87.61,"trend+mean-reversion (60d MA), 95% vol band",MEDIUM

@@ -1,0 +1,7 @@
+ticker,company,industry,weight,shares,entry_price,invested_usd,expected_30d_return,rationale
+WNDH,WindHarbor Power,Renewable Energy,0.2167,315,68.75,21656.25,0.0236,"Debate SIGNAL, forecast +2.4% / 30d."
+NVSC,Nova Semiconductors,Semiconductors,0.2167,42,514.69,21616.98,0.037,"Debate SIGNAL, forecast +3.7% / 30d."
+CHPF,ChipFoundry Co,Semiconductors,0.2166,506,42.79,21651.74,0.0108,"Debate SIGNAL, forecast +1.1% / 30d."
+CLHV,CloudHaven Inc,Cloud Software,0.2093,55,378.9,20839.5,0.0347,"Debate MIXED, forecast +3.5% / 30d."
+SHSP,ShopSphere,E-commerce,0.0833,46,180.7,8312.2,0.0536,"Debate MIXED, forecast +5.4% / 30d."
+CLVT,CellVita Pharma,Biotech,0.0574,28,201.94,5654.32,0.0369,"Debate MIXED, forecast +3.7% / 30d."

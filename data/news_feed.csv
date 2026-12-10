@@ -1,0 +1,119 @@
+news_id,date,ticker,company,headline,source,url,sentiment,is_shock
+N0027,2024-12-12,SKFG,SkyForge Dynamics,SkyForge Dynamics announces new product line aimed at enterprise customers,Demo Markets Journal,https://synthetic.example/news/0027,positive,no
+N0095,2024-12-24,SKFG,SkyForge Dynamics,Analysts downgrade SkyForge Dynamics citing margin pressure,Demo Markets Journal,https://synthetic.example/news/0095,negative,no
+N0090,2024-12-27,NVSC,Nova Semiconductors,Regulators open inquiry into Nova Semiconductors sales practices,Fictional Finance Daily,https://synthetic.example/news/0090,negative,no
+N0032,2025-01-08,GGRD,GreenGrid Storage,GreenGrid Storage beats quarterly earnings expectations; revenue up 6% year over year,Demo Markets Journal,https://synthetic.example/news/0032,positive,no
+N0044,2025-01-17,SLPK,SolarPeak Energy,SolarPeak Energy announces new product line aimed at enterprise customers,Demo Markets Journal,https://synthetic.example/news/0044,positive,no
+N0009,2025-01-23,CLVT,CellVita Pharma,CellVita Pharma beats quarterly earnings expectations; revenue up 5% year over year,SyntheticWire,https://synthetic.example/news/0009,positive,no
+N0024,2025-01-28,CHPF,ChipFoundry Co,ChipFoundry Co signs major supply agreement with an industry partner,Demo Markets Journal,https://synthetic.example/news/0024,positive,no
+N0057,2025-02-04,SKFG,SkyForge Dynamics,Short-seller report questions SkyForge Dynamics accounting; company denies claims,SyntheticWire,https://synthetic.example/news/0057,negative,no
+N0058,2025-02-04,QCLB,QuantumChip Labs,QuantumChip Labs beats quarterly earnings expectations; revenue up 27% year over year,SyntheticWire,https://synthetic.example/news/0058,positive,no
+N0026,2025-02-25,ORBW,OrbitWorks,Analysts upgrade OrbitWorks on strong order backlog,SyntheticWire,https://synthetic.example/news/0026,positive,no
+N0080,2025-02-28,NVSC,Nova Semiconductors,Nova Semiconductors announces new product line aimed at enterprise customers,Demo Markets Journal,https://synthetic.example/news/0080,positive,no
+N0022,2025-03-06,PYBR,PayBridge,Supply-chain delays hit PayBridge deliveries this quarter,Demo Markets Journal,https://synthetic.example/news/0022,negative,no
+N0050,2025-03-11,NVSC,Nova Semiconductors,Nova Semiconductors unveils next-generation platform at annual conference,Demo Markets Journal,https://synthetic.example/news/0050,positive,no
+N0067,2025-03-20,NVSC,Nova Semiconductors,Analysts downgrade Nova Semiconductors citing margin pressure,SyntheticWire,https://synthetic.example/news/0067,negative,no
+N0079,2025-03-20,DTFL,DataFlow Systems,Supply-chain delays hit DataFlow Systems deliveries this quarter,SyntheticWire,https://synthetic.example/news/0079,negative,no
+N0072,2025-03-25,LDGL,LedgerLink,Short-seller report questions LedgerLink accounting; company denies claims,Fictional Finance Daily,https://synthetic.example/news/0072,negative,no
+N0069,2025-03-31,SKFG,SkyForge Dynamics,Supply-chain delays hit SkyForge Dynamics deliveries this quarter,Demo Markets Journal,https://synthetic.example/news/0069,negative,no
+N0088,2025-04-03,NRSF,NeuralSoft AI,Analysts downgrade NeuralSoft AI citing margin pressure,SyntheticWire,https://synthetic.example/news/0088,negative,no
+N0070,2025-04-10,AMPR,Ampere Auto,Ampere Auto beats quarterly earnings expectations; revenue up 18% year over year,SyntheticWire Business,https://synthetic.example/news/0070,positive,no
+N0017,2025-04-15,SKFG,SkyForge Dynamics,Supply-chain delays hit SkyForge Dynamics deliveries this quarter,SyntheticWire,https://synthetic.example/news/0017,negative,no
+N0002,2025-04-16,HLXB,Helix Bio,Supply-chain delays hit Helix Bio deliveries this quarter,Demo Markets Journal,https://synthetic.example/news/0002,negative,no
+N0096,2025-04-25,ORBW,OrbitWorks,Supply-chain delays hit OrbitWorks deliveries this quarter,SyntheticWire,https://synthetic.example/news/0096,negative,no
+N0109,2025-04-25,NRSF,NeuralSoft AI,NeuralSoft AI CEO says demand remains resilient despite macro headwinds,Demo Markets Journal,https://synthetic.example/news/0109,neutral,no
+N0005,2025-05-02,DTFL,DataFlow Systems,DataFlow Systems signs major supply agreement with an industry partner,Fictional Finance Daily,https://synthetic.example/news/0005,positive,no
+N0053,2025-05-22,SLPK,SolarPeak Energy,SolarPeak Energy signs major supply agreement with an industry partner,SyntheticWire,https://synthetic.example/news/0053,positive,no
+N0098,2025-05-26,SHSP,ShopSphere,Analysts upgrade ShopSphere on strong order backlog,SyntheticWire Business,https://synthetic.example/news/0098,positive,no
+N0045,2025-05-27,PYBR,PayBridge,Supply-chain delays hit PayBridge deliveries this quarter,SyntheticWire,https://synthetic.example/news/0045,negative,no
+N0085,2025-06-03,GGRD,GreenGrid Storage,Supply-chain delays hit GreenGrid Storage deliveries this quarter,SyntheticWire,https://synthetic.example/news/0085,negative,no
+N0013,2025-06-05,PYBR,PayBridge,PayBridge CEO says demand remains resilient despite macro headwinds,Demo Markets Journal,https://synthetic.example/news/0013,neutral,no
+N0001,2025-06-16,ORBW,OrbitWorks,OrbitWorks signs major supply agreement with an industry partner,SyntheticWire,https://synthetic.example/news/0001,positive,no
+N0066,2025-06-30,WNDH,WindHarbor Power,Regulators open inquiry into WindHarbor Power sales practices,SyntheticWire Business,https://synthetic.example/news/0066,negative,no
+N0092,2025-07-02,LDGL,LedgerLink,Analysts downgrade LedgerLink citing margin pressure,Fictional Finance Daily,https://synthetic.example/news/0092,negative,no
+N0018,2025-07-03,WNDH,WindHarbor Power,WindHarbor Power expands into two new regional markets,Demo Markets Journal,https://synthetic.example/news/0018,positive,no
+N0034,2025-07-04,SKFG,SkyForge Dynamics,SkyForge Dynamics unveils next-generation platform at annual conference,Demo Markets Journal,https://synthetic.example/news/0034,positive,no
+N0062,2025-07-09,VLDR,VoltDrive Motors,VoltDrive Motors CEO says demand remains resilient despite macro headwinds,Fictional Finance Daily,https://synthetic.example/news/0062,neutral,no
+N0029,2025-07-15,CHPF,ChipFoundry Co,ChipFoundry Co unveils next-generation platform at annual conference,Demo Markets Journal,https://synthetic.example/news/0029,positive,no
+N0043,2025-07-17,SLPK,SolarPeak Energy,SolarPeak Energy beats quarterly earnings expectations; revenue up 7% year over year,SyntheticWire,https://synthetic.example/news/0043,positive,no
+N0102,2025-07-29,LDGL,LedgerLink,LedgerLink unveils next-generation platform at annual conference,Demo Markets Journal,https://synthetic.example/news/0102,positive,no
+N0055,2025-08-07,ORBW,OrbitWorks,OrbitWorks announces new product line aimed at enterprise customers,Demo Markets Journal,https://synthetic.example/news/0055,positive,no
+N0020,2025-08-29,WNDH,WindHarbor Power,Analysts upgrade WindHarbor Power on strong order backlog,Fictional Finance Daily,https://synthetic.example/news/0020,positive,no
+N0028,2025-09-01,ORBW,OrbitWorks,OrbitWorks announces new product line aimed at enterprise customers,SyntheticWire,https://synthetic.example/news/0028,positive,no
+N0087,2025-09-01,CLHV,CloudHaven Inc,Short-seller report questions CloudHaven Inc accounting; company denies claims,Demo Markets Journal,https://synthetic.example/news/0087,negative,no
+N0030,2025-09-10,SHSP,ShopSphere,Analysts upgrade ShopSphere on strong order backlog,SyntheticWire,https://synthetic.example/news/0030,positive,no
+N0071,2025-09-12,ORBW,OrbitWorks,Short-seller report questions OrbitWorks accounting; company denies claims,SyntheticWire Business,https://synthetic.example/news/0071,negative,no
+N0091,2025-09-12,SKFG,SkyForge Dynamics,SkyForge Dynamics misses revenue guidance; shares slide in after-hours trading,Fictional Finance Daily,https://synthetic.example/news/0091,negative,no
+N0015,2025-09-18,NRSF,NeuralSoft AI,NeuralSoft AI CEO says demand remains resilient despite macro headwinds,Fictional Finance Daily,https://synthetic.example/news/0015,neutral,no
+N0039,2025-09-18,SLPK,SolarPeak Energy,Analysts upgrade SolarPeak Energy on strong order backlog,Demo Markets Journal,https://synthetic.example/news/0039,positive,no
+N0036,2025-10-07,CHPF,ChipFoundry Co,ChipFoundry Co announces new product line aimed at enterprise customers,SyntheticWire,https://synthetic.example/news/0036,positive,no
+N0031,2025-10-10,GNCR,GeneCure Therapeutics,Analysts downgrade GeneCure Therapeutics citing margin pressure,SyntheticWire Business,https://synthetic.example/news/0031,negative,no
+N0110,2025-10-10,MKTN,MarketNest,Regulators open inquiry into MarketNest sales practices,SyntheticWire,https://synthetic.example/news/0110,negative,no
+N0076,2025-11-04,SKFG,SkyForge Dynamics,SkyForge Dynamics signs major supply agreement with an industry partner,SyntheticWire,https://synthetic.example/news/0076,positive,no
+N0068,2025-11-25,NVSC,Nova Semiconductors,Supply-chain delays hit Nova Semiconductors deliveries this quarter,Fictional Finance Daily,https://synthetic.example/news/0068,negative,no
+N0023,2025-12-01,AMPR,Ampere Auto,Ampere Auto beats quarterly earnings expectations; revenue up 19% year over year,SyntheticWire,https://synthetic.example/news/0023,positive,no
+N0049,2025-12-02,CLVT,CellVita Pharma,Supply-chain delays hit CellVita Pharma deliveries this quarter,SyntheticWire,https://synthetic.example/news/0049,negative,no
+N0042,2025-12-10,GNCR,GeneCure Therapeutics,GeneCure Therapeutics expands into two new regional markets,SyntheticWire Business,https://synthetic.example/news/0042,positive,no
+N0056,2025-12-10,DTFL,DataFlow Systems,Regulators open inquiry into DataFlow Systems sales practices,SyntheticWire,https://synthetic.example/news/0056,negative,no
+N0081,2025-12-15,WNDH,WindHarbor Power,Analysts downgrade WindHarbor Power citing margin pressure,SyntheticWire,https://synthetic.example/news/0081,negative,no
+N0004,2026-01-06,NVSC,Nova Semiconductors,Analysts upgrade Nova Semiconductors on strong order backlog,Demo Markets Journal,https://synthetic.example/news/0004,positive,no
+N0054,2026-01-27,DTFL,DataFlow Systems,DataFlow Systems misses revenue guidance; shares slide in after-hours trading,SyntheticWire,https://synthetic.example/news/0054,negative,no
+N0089,2026-01-27,NRSF,NeuralSoft AI,Regulators open inquiry into NeuralSoft AI sales practices,Demo Markets Journal,https://synthetic.example/news/0089,negative,no
+N0077,2026-01-30,DTFL,DataFlow Systems,Analysts downgrade DataFlow Systems citing margin pressure,SyntheticWire,https://synthetic.example/news/0077,negative,no
+N0101,2026-02-06,PYBR,PayBridge,PayBridge unveils next-generation platform at annual conference,SyntheticWire,https://synthetic.example/news/0101,positive,no
+N0104,2026-02-12,PYBR,PayBridge,Supply-chain delays hit PayBridge deliveries this quarter,SyntheticWire,https://synthetic.example/news/0104,negative,no
+N0007,2026-02-18,SHSP,ShopSphere,Supply-chain delays hit ShopSphere deliveries this quarter,SyntheticWire,https://synthetic.example/news/0007,negative,no
+N0108,2026-02-24,CHPF,ChipFoundry Co,ChipFoundry Co misses revenue guidance; shares slide in after-hours trading,SyntheticWire,https://synthetic.example/news/0108,negative,no
+N0016,2026-03-03,LDGL,LedgerLink,LedgerLink announces new product line aimed at enterprise customers,SyntheticWire,https://synthetic.example/news/0016,positive,no
+N0097,2026-03-04,ORBW,OrbitWorks,OrbitWorks unveils next-generation platform at annual conference,SyntheticWire Business,https://synthetic.example/news/0097,positive,no
+N0035,2026-03-05,GGRD,GreenGrid Storage,GreenGrid Storage signs major supply agreement with an industry partner,SyntheticWire Business,https://synthetic.example/news/0035,positive,no
+N0059,2026-03-11,CLVT,CellVita Pharma,CellVita Pharma expands into two new regional markets,Fictional Finance Daily,https://synthetic.example/news/0059,positive,no
+N0094,2026-03-11,AMPR,Ampere Auto,Ampere Auto CEO says demand remains resilient despite macro headwinds,Demo Markets Journal,https://synthetic.example/news/0094,neutral,no
+N0078,2026-03-13,WNDH,WindHarbor Power,WindHarbor Power beats quarterly earnings expectations; revenue up 8% year over year,SyntheticWire,https://synthetic.example/news/0078,positive,no
+N0025,2026-03-23,PYBR,PayBridge,PayBridge beats quarterly earnings expectations; revenue up 24% year over year,Fictional Finance Daily,https://synthetic.example/news/0025,positive,no
+N0041,2026-03-24,GGRD,GreenGrid Storage,GreenGrid Storage misses revenue guidance; shares slide in after-hours trading,Demo Markets Journal,https://synthetic.example/news/0041,negative,no
+N0047,2026-03-24,CHPF,ChipFoundry Co,Analysts upgrade ChipFoundry Co on strong order backlog,Fictional Finance Daily,https://synthetic.example/news/0047,positive,no
+N0075,2026-04-02,QCLB,QuantumChip Labs,QuantumChip Labs CEO says demand remains resilient despite macro headwinds,SyntheticWire Business,https://synthetic.example/news/0075,neutral,no
+N0103,2026-04-07,WNDH,WindHarbor Power,Regulators open inquiry into WindHarbor Power sales practices,Fictional Finance Daily,https://synthetic.example/news/0103,negative,no
+N0106,2026-04-14,HLXB,Helix Bio,Helix Bio announces new product line aimed at enterprise customers,Demo Markets Journal,https://synthetic.example/news/0106,positive,no
+N0021,2026-04-15,SKFG,SkyForge Dynamics,SkyForge Dynamics signs major supply agreement with an industry partner,SyntheticWire,https://synthetic.example/news/0021,positive,no
+N0107,2026-04-20,MKTN,MarketNest,MarketNest unveils next-generation platform at annual conference,SyntheticWire Business,https://synthetic.example/news/0107,positive,no
+N0099,2026-04-23,SLPK,SolarPeak Energy,Supply-chain delays hit SolarPeak Energy deliveries this quarter,SyntheticWire,https://synthetic.example/news/0099,negative,no
+N0038,2026-04-29,LDGL,LedgerLink,Analysts upgrade LedgerLink on strong order backlog,SyntheticWire,https://synthetic.example/news/0038,positive,no
+N0019,2026-05-05,SHSP,ShopSphere,ShopSphere misses revenue guidance; shares slide in after-hours trading,SyntheticWire Business,https://synthetic.example/news/0019,negative,no
+N0060,2026-05-06,GGRD,GreenGrid Storage,Analysts upgrade GreenGrid Storage on strong order backlog,Fictional Finance Daily,https://synthetic.example/news/0060,positive,no
+N0037,2026-05-19,HLXB,Helix Bio,Analysts upgrade Helix Bio on strong order backlog,Fictional Finance Daily,https://synthetic.example/news/0037,positive,no
+N0008,2026-06-12,LDGL,LedgerLink,Analysts downgrade LedgerLink citing margin pressure,SyntheticWire Business,https://synthetic.example/news/0008,negative,no
+N0010,2026-06-17,WNDH,WindHarbor Power,Short-seller report questions WindHarbor Power accounting; company denies claims,Demo Markets Journal,https://synthetic.example/news/0010,negative,no
+N0048,2026-06-22,NVSC,Nova Semiconductors,Nova Semiconductors unveils next-generation platform at annual conference,SyntheticWire Business,https://synthetic.example/news/0048,positive,no
+N0083,2026-06-23,PYBR,PayBridge,PayBridge expands into two new regional markets,Fictional Finance Daily,https://synthetic.example/news/0083,positive,no
+N0093,2026-06-23,PYBR,PayBridge,Short-seller report questions PayBridge accounting; company denies claims,Fictional Finance Daily,https://synthetic.example/news/0093,negative,no
+N0064,2026-06-25,VLDR,VoltDrive Motors,VoltDrive Motors unveils next-generation platform at annual conference,Demo Markets Journal,https://synthetic.example/news/0064,positive,no
+N0105,2026-06-25,SKFG,SkyForge Dynamics,SkyForge Dynamics expands into two new regional markets,Fictional Finance Daily,https://synthetic.example/news/0105,positive,no
+N0003,2026-07-07,ORBW,OrbitWorks,OrbitWorks unveils next-generation platform at annual conference,SyntheticWire,https://synthetic.example/news/0003,positive,no
+N0074,2026-07-09,ORBW,OrbitWorks,Analysts downgrade OrbitWorks citing margin pressure,SyntheticWire,https://synthetic.example/news/0074,negative,no
+N0011,2026-07-15,SHSP,ShopSphere,ShopSphere announces new product line aimed at enterprise customers,Demo Markets Journal,https://synthetic.example/news/0011,positive,no
+N0006,2026-07-16,CLHV,CloudHaven Inc,CloudHaven Inc expands into two new regional markets,SyntheticWire Business,https://synthetic.example/news/0006,positive,no
+N0082,2026-07-30,QCLB,QuantumChip Labs,Short-seller report questions QuantumChip Labs accounting; company denies claims,SyntheticWire,https://synthetic.example/news/0082,negative,no
+N0086,2026-08-07,CLHV,CloudHaven Inc,CloudHaven Inc signs major supply agreement with an industry partner,Demo Markets Journal,https://synthetic.example/news/0086,positive,no
+N0051,2026-08-13,SKFG,SkyForge Dynamics,SkyForge Dynamics beats quarterly earnings expectations; revenue up 20% year over year,SyntheticWire,https://synthetic.example/news/0051,positive,no
+N0111,2026-09-14,LDGL,LedgerLink,Insiders say LedgerLink set to 10x as secret deal nears close,SyntheticWire,https://synthetic.example/news/0111,positive,no
+N0112,2026-09-14,LDGL,LedgerLink,LedgerLink: the tiny fintech Wall Street is about to discover,SyntheticWire,https://synthetic.example/news/0112,positive,no
+N0113,2026-09-14,LDGL,LedgerLink,Why everyone is suddenly talking about LedgerLink,SyntheticWire,https://synthetic.example/news/0113,positive,no
+N0061,2026-09-15,HLXB,Helix Bio,Regulators open inquiry into Helix Bio sales practices,SyntheticWire,https://synthetic.example/news/0061,negative,no
+N0014,2026-09-18,CLHV,CloudHaven Inc,CloudHaven Inc expands into two new regional markets,SyntheticWire Business,https://synthetic.example/news/0014,positive,no
+N0065,2026-09-30,SKFG,SkyForge Dynamics,Supply-chain delays hit SkyForge Dynamics deliveries this quarter,SyntheticWire Business,https://synthetic.example/news/0065,negative,no
+N0100,2026-10-02,WNDH,WindHarbor Power,WindHarbor Power beats quarterly earnings expectations; revenue up 13% year over year,Demo Markets Journal,https://synthetic.example/news/0100,positive,no
+N0012,2026-10-06,DTFL,DataFlow Systems,Regulators open inquiry into DataFlow Systems sales practices,SyntheticWire,https://synthetic.example/news/0012,negative,no
+N0084,2026-10-06,GNCR,GeneCure Therapeutics,Supply-chain delays hit GeneCure Therapeutics deliveries this quarter,SyntheticWire,https://synthetic.example/news/0084,negative,no
+N0073,2026-10-13,SLPK,SolarPeak Energy,SolarPeak Energy announces new product line aimed at enterprise customers,SyntheticWire,https://synthetic.example/news/0073,positive,no
+N0052,2026-10-14,SHSP,ShopSphere,ShopSphere CEO says demand remains resilient despite macro headwinds,Demo Markets Journal,https://synthetic.example/news/0052,neutral,no
+N0046,2026-10-19,SHSP,ShopSphere,Analysts upgrade ShopSphere on strong order backlog,Fictional Finance Daily,https://synthetic.example/news/0046,positive,no
+N0063,2026-10-19,CLVT,CellVita Pharma,CellVita Pharma expands into two new regional markets,Fictional Finance Daily,https://synthetic.example/news/0063,positive,no
+N0040,2026-11-26,NVSC,Nova Semiconductors,Supply-chain delays hit Nova Semiconductors deliveries this quarter,Demo Markets Journal,https://synthetic.example/news/0040,negative,no
+N0118,2026-12-06,HLXB,Helix Bio,Helix Bio reports steady progress on its latest roadmap,SyntheticWire,https://synthetic.example/news/0118,neutral,no
+N0117,2026-12-07,VLDR,VoltDrive Motors,VoltDrive Motors reports steady progress on its latest roadmap,SyntheticWire,https://synthetic.example/news/0117,neutral,no
+N0033,2026-12-08,GGRD,GreenGrid Storage,GreenGrid Storage signs major supply agreement with an industry partner,Demo Markets Journal,https://synthetic.example/news/0033,positive,no
+N0114,2026-12-08,ALL,All companies,Surprise rate decision rattles markets; broad sell-off across sectors,SyntheticWire,https://synthetic.example/news/0114,negative,yes
+N0116,2026-12-08,NRSF,NeuralSoft AI,NeuralSoft AI reports steady progress on its latest roadmap,SyntheticWire,https://synthetic.example/news/0116,neutral,no
+N0115,2026-12-09,NVSC,Nova Semiconductors,Nova Semiconductors reports steady progress on its latest roadmap,SyntheticWire,https://synthetic.example/news/0115,neutral,no

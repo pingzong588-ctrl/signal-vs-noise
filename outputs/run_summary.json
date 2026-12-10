@@ -1,0 +1,25 @@
+{
+  "last_data_date": "2026-12-09",
+  "forecast_window": [
+    "2026-12-10",
+    "2027-01-08"
+  ],
+  "companies": 20,
+  "news_items": 118,
+  "forecast_rows": 600,
+  "portfolio_holdings": 6,
+  "portfolio_weight_sum": 1.0,
+  "watchdog_flags": 41,
+  "shock_detected": true,
+  "portfolio_caps": {
+    "holding_cap": 0.2167,
+    "industry_cap": 0.4333,
+    "n_holdings": 6,
+    "caps_relaxed": true
+  },
+  "verdicts": {
+    "MIXED": 11,
+    "NOISE": 5,
+    "SIGNAL": 4
+  }
+}
